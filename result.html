@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Result</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Quiz Completed!</h1>
+    <p>Your Score is: <span id="score"></span>/4</p>
+    <a href="index.html" class="btn">Play Again</a>
+</div>
+<script>
+    document.getElementById('score').innerText = localStorage.getItem('score') || 0;
+    localStorage.setItem('score', 0);
+</script>
+</body>
+</html>
